@@ -9,6 +9,15 @@ No rules of music are written into generation. When the output is weak, the fix 
 
 An earlier attempt used hand-written counterpoint rules. It matched Bach on many statistics and was still unpleasant to listen to, so it was dropped. That code is kept in `archive/`.
 
+## Listen
+
+The two best pieces so far, unedited:
+
+- [Vivaldi-style concerto (MP3)](https://huggingface.co/knoguchi/music-llm/resolve/main/samples/vivaldi_00.mp3)
+- [Bach-style fugue (MP3)](https://huggingface.co/knoguchi/music-llm/resolve/main/samples/bach_00.mp3)
+
+Players are on the [Hugging Face page](https://huggingface.co/knoguchi/music-llm#samples).
+
 ## Layout
 
 | Folder | Contents |
@@ -21,7 +30,7 @@ An earlier attempt used hand-written counterpoint rules. It matched Bach on many
 | `archive/chorale/` | First experiments: four-part Bach chorales, one token per beat |
 | `archive/trio/` | Rule-guided fugues for two violins and bass |
 
-Checkpoints are on [Hugging Face](https://huggingface.co/knoguchi/music-llm). Datasets and MP3 files are not published. Comments, log messages and tag names are in Japanese.
+Checkpoints are on [Hugging Face](https://huggingface.co/knoguchi/music-llm). Datasets are not included. Comments, log messages and tag names are in Japanese.
 
 ## Design
 
