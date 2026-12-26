@@ -21,7 +21,7 @@ An earlier attempt used hand-written counterpoint rules. It matched Bach on many
 | `archive/chorale/` | First experiments: four-part Bach chorales, one token per beat |
 | `archive/trio/` | Rule-guided fugues for two violins and bass |
 
-Datasets, checkpoints and MP3 files are not in the repository. Comments, log messages and tag names are in Japanese.
+Checkpoints are on [Hugging Face](https://huggingface.co/knoguchi/music-llm). Datasets and MP3 files are not published. Comments, log messages and tag names are in Japanese.
 
 ## Design
 
@@ -79,7 +79,16 @@ pip install torch numpy music21 symusic
 
 Run every command from the repository root.
 
-### Data
+### Trained models
+
+```bash
+pip install huggingface_hub
+hf download knoguchi/music-llm --include "*.pt" --local-dir .
+```
+
+With these, the commands under [Inference](#inference) work without the training data, except continuing Bach openings.
+
+### Data (for training)
 
 | Source | Used for | Location |
 |---|---|---|
